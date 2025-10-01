@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Harpenden U13s — Team Selector</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Harpenden U13s — Team Selector</h1>
+        <p>Drag players between Pools (Forwards/Backs), the three team lists (1–14), and Not Available. Auto-saves to your browser.</p>
+        <div class="toolbar">
+          <div class="add-player">
+            <input id="newName" placeholder="Add player name" />
+            <select id="newRole">
+              <option value="forward">Forward</option>
+              <option value="back">Back</option>
+            </select>
+            <button id="addBtn">Add</button>
+          </div>
+          <div class="io">
+            <button id="exportBtn">Export JSON</button>
+            <label class="importLabel">
+              Import JSON <input type="file" id="importFile" accept="application/json" />
+            </label>
+            <button id="resetBtn" class="danger">Reset</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="grid">
+        <section class="column">
+          <div class="card">
+            <h2>Pool — Forwards</h2>
+            <div class="dropzone list" id="pool-forward"></div>
+          </div>
+          <div class="card">
+            <h2>Pool — Backs</h2>
+            <div class="dropzone list" id="pool-back"></div>
+          </div>
+          <div class="card">
+            <h2>Not Available</h2>
+            <div class="dropzone list" id="not-available"></div>
+          </div>
+        </section>
+
+        <section class="column">
+          <div class="card">
+            <h2>A – Team</h2>
+            <div class="team" id="team-A"></div>
+          </div>
+        </section>
+
+        <section class="column">
+          <div class="card">
+            <h2>B – Team</h2>
+            <div class="team" id="team-B"></div>
+          </div>
+        </section>
+
+        <section class="column">
+          <div class="card">
+            <h2>Development Squad</h2>
+            <div class="team" id="team-Dev"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <small>Tip: Drag onto a numbered slot to assign. Click ✕ to send a player back to their pool. Use Export/Import to share with coaches.</small>
+      </footer>
+    </div>
+
+    <script>window.DEFAULT_PLAYERS = ["Charlie Wilson", "Logan Stokes", "Mikey Weiss", "Tyler Ellis", "Niam Baker", "Tommy Staples", "Archie Strang", "Angus Chambers", "Owen Brayton", "Dexter Roberts", "Rufus Johnson", "Cameron Smith", "Kai Kapadia", "Matty Durno", "Jude Sladen", "Scott Lloyd", "Mylo Molloy", "Hugh Campbell", "Jonny Andrea", "Henry Barcock", "Jeb Butler", "Aran Dansana", "Joel Day", "Oscar Grant", "Ernie Harrison", "Monty Wathorn", "Will Haynes", "Toby Keep", "Hari Lall", "Caleb Lynam", "Jamie Manning", "Josiah Mansour", "Gary McCrystal", "Joseph McNally", "Jack Peters", "Henry Schofield", "Harry Smith", "Josh Smith", "Wilson Stokes", "Harvey Temperley", "Bertie Tompkins", "Josh Veitch", "Alexander Ward", "James Wingart", "Dan Eccles", "Kasper Le Bas"];</script>
+    <script src="./script.js"></script>
+  </body>
+</html>
